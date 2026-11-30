@@ -66,7 +66,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className="scroll-smooth">
-      <body className={`${poppins.className} bg-slate-50 text-slate-900 antialiased selection:bg-gold selection:text-navy-950`}>
+      <body className={`${poppins.className} bg-[#F8FAFC] text-slate-900 antialiased selection:bg-brand-blue selection:text-white`}>
         {children}
       </body>
     </html>

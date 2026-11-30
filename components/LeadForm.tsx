@@ -72,7 +72,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
   }
 
   return (
-    <div className="w-full bg-white border border-slate-200/90 rounded-2xl shadow-xl p-6 sm:p-8 lg:p-10">
+    <div className="w-full bg-white border border-slate-200/90 rounded-2xl shadow-[0_8px_30px_rgb(15,23,42,0.06)] p-6 sm:p-8 lg:p-10">
       {/* Seletor de Abas */}
       <div className="flex p-1.5 bg-slate-100 rounded-xl border border-slate-200 mb-8">
         <button
@@ -83,11 +83,11 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
           }}
           className={`flex-1 py-3 px-4 rounded-lg text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all duration-200 ${
             activeTab === "orcamento"
-              ? "bg-gold text-navy-950 shadow-md"
-              : "text-slate-600 hover:text-slate-950 hover:bg-white/60"
+              ? "bg-[#0B132B] text-white shadow-md"
+              : "text-slate-600 hover:text-slate-900 hover:bg-white/60"
           }`}
         >
-          <Calculator className="w-4 h-4" />
+          <Calculator className={`w-4 h-4 ${activeTab === "orcamento" ? "text-brand-sky" : "text-slate-500"}`} />
           Solicitar Orçamento
         </button>
 
@@ -99,11 +99,11 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
           }}
           className={`flex-1 py-3 px-4 rounded-lg text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all duration-200 ${
             activeTab === "visita"
-              ? "bg-gold text-navy-950 shadow-md"
-              : "text-slate-600 hover:text-slate-950 hover:bg-white/60"
+              ? "bg-[#0B132B] text-white shadow-md"
+              : "text-slate-600 hover:text-slate-900 hover:bg-white/60"
           }`}
         >
-          <Calendar className="w-4 h-4" />
+          <Calendar className={`w-4 h-4 ${activeTab === "visita" ? "text-brand-sky" : "text-slate-500"}`} />
           Agendar Visita Técnica
         </button>
       </div>
@@ -126,7 +126,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <User className="w-3.5 h-3.5 text-gold-dark" /> Seu Nome
+                <User className="w-3.5 h-3.5 text-brand-blue" /> Seu Nome
               </label>
               <input
                 type="text"
@@ -134,13 +134,13 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
                 placeholder="Ex.: Carlos Silva"
                 value={quoteData.nome}
                 onChange={(e) => setQuoteData({ ...quoteData, nome: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
               />
             </div>
 
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <Building className="w-3.5 h-3.5 text-gold-dark" /> Empresa / Consultório
+                <Building className="w-3.5 h-3.5 text-brand-blue" /> Empresa / Consultório
               </label>
               <input
                 type="text"
@@ -148,7 +148,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
                 placeholder="Ex.: Clínica Sorriso / Advocacia Silva"
                 value={quoteData.empresa}
                 onChange={(e) => setQuoteData({ ...quoteData, empresa: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
               />
             </div>
           </div>
@@ -156,7 +156,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <Phone className="w-3.5 h-3.5 text-gold-dark" /> WhatsApp com DDD
+                <Phone className="w-3.5 h-3.5 text-brand-blue" /> WhatsApp com DDD
               </label>
               <input
                 type="tel"
@@ -164,18 +164,18 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
                 placeholder="(48) 99999-9999"
                 value={quoteData.telefone}
                 onChange={(e) => setQuoteData({ ...quoteData, telefone: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
               />
             </div>
 
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-gold-dark" /> Município
+                <MapPin className="w-3.5 h-3.5 text-brand-blue" /> Município
               </label>
               <select
                 value={quoteData.cidade}
                 onChange={(e) => setQuoteData({ ...quoteData, cidade: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 focus:outline-none transition-all"
               >
                 <option value="São José">São José - SC</option>
                 <option value="Florianópolis">Florianópolis - SC</option>
@@ -194,7 +194,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
               <select
                 value={quoteData.tipoEspaco}
                 onChange={(e) => setQuoteData({ ...quoteData, tipoEspaco: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-3 py-3 text-xs text-slate-900 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-3 py-3 text-xs text-slate-900 focus:outline-none transition-all"
               >
                 <option value="Pequeno Escritório / Empresa">Pequeno Escritório</option>
                 <option value="Consultório Médico / Odontológico">Consultório / Clínica</option>
@@ -206,12 +206,12 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
 
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1">
-                <Layers className="w-3.5 h-3.5 text-gold-dark" /> Plano Escolhido
+                <Layers className="w-3.5 h-3.5 text-brand-blue" /> Plano Escolhido
               </label>
               <select
                 value={quoteData.pacote}
                 onChange={(e) => setQuoteData({ ...quoteData, pacote: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-3 py-3 text-xs text-slate-900 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-3 py-3 text-xs text-slate-900 focus:outline-none transition-all"
               >
                 <option value="Plano Dinâmico (2x por semana - Mais Escolhido)">Plano Dinâmico (2x/semana - Recomendado)</option>
                 <option value="Plano Diário (Segunda a Sexta - Frequência Inteligente)">Plano Diário (Seg a Sex)</option>
@@ -227,7 +227,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
               <select
                 value={quoteData.frequencia}
                 onChange={(e) => setQuoteData({ ...quoteData, frequencia: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-3 py-3 text-xs text-slate-900 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-3 py-3 text-xs text-slate-900 focus:outline-none transition-all"
               >
                 <option value="2x por semana (2ª e 4ª ou 3ª e 5ª - dias e horários definidos)">2x por semana (2ª e 4ª ou 3ª e 5ª)</option>
                 <option value="Diária (Segunda a sexta-feira - horários alinhados)">Diária (Segunda a sexta-feira)</option>
@@ -239,22 +239,22 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-              <MessageSquare className="w-3.5 h-3.5 text-gold-dark" /> Detalhes ou Metragem Aproximada (Opcional)
+              <MessageSquare className="w-3.5 h-3.5 text-brand-blue" /> Detalhes ou Metragem Aproximada (Opcional)
             </label>
             <textarea
               rows={3}
               placeholder="Ex.: Metragem aproximada de 100m², 2 banheiros e 1 copa. Gostaria de atendimento no período da manhã com pessoa fixa..."
               value={quoteData.mensagem}
               onChange={(e) => setQuoteData({ ...quoteData, mensagem: e.target.value })}
-              className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+              className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
             />
           </div>
 
           <Button
             type="submit"
-            className="w-full py-4 bg-gold hover:bg-gold-hover text-navy-950 text-base font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"
+            className="w-full py-4 bg-gradient-to-r from-[#004A6F] to-[#0284C7] hover:from-[#003854] hover:to-[#0369A1] text-white text-base font-bold rounded-xl shadow-lg shadow-sky-900/20 active:scale-[0.99] transition-all flex items-center justify-center gap-2"
           >
-            <Send className="w-5 h-5" />
+            <Send className="w-5 h-5 text-brand-sky" />
             Enviar Solicitação Direto no WhatsApp
           </Button>
           <p className="text-center text-xs text-slate-500">
@@ -269,7 +269,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <User className="w-3.5 h-3.5 text-gold-dark" /> Seu Nome
+                <User className="w-3.5 h-3.5 text-brand-blue" /> Seu Nome
               </label>
               <input
                 type="text"
@@ -277,13 +277,13 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
                 placeholder="Ex.: Dra. Marina Castro"
                 value={visitData.nome}
                 onChange={(e) => setVisitData({ ...visitData, nome: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
               />
             </div>
 
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <Building className="w-3.5 h-3.5 text-gold-dark" /> Nome da Empresa / Consultório
+                <Building className="w-3.5 h-3.5 text-brand-blue" /> Nome da Empresa / Consultório
               </label>
               <input
                 type="text"
@@ -291,7 +291,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
                 placeholder="Ex.: Consultório Integrado"
                 value={visitData.empresa}
                 onChange={(e) => setVisitData({ ...visitData, empresa: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
               />
             </div>
           </div>
@@ -299,7 +299,7 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <Phone className="w-3.5 h-3.5 text-gold-dark" /> WhatsApp com DDD
+                <Phone className="w-3.5 h-3.5 text-brand-blue" /> WhatsApp com DDD
               </label>
               <input
                 type="tel"
@@ -307,18 +307,18 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
                 placeholder="(48) 98888-8888"
                 value={visitData.telefone}
                 onChange={(e) => setVisitData({ ...visitData, telefone: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
               />
             </div>
 
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-gold-dark" /> Município
+                <MapPin className="w-3.5 h-3.5 text-brand-blue" /> Município
               </label>
               <select
                 value={visitData.cidade}
                 onChange={(e) => setVisitData({ ...visitData, cidade: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 focus:outline-none transition-all"
               >
                 <option value="São José">São José - SC</option>
                 <option value="Florianópolis">Florianópolis - SC</option>
@@ -332,25 +332,25 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
           <div className="grid sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-gold-dark" /> Bairro ou Endereço
+                <MapPin className="w-3.5 h-3.5 text-brand-blue" /> Bairro ou Endereço
               </label>
               <input
                 type="text"
                 placeholder="Ex.: Kobrasol / Campinas / Centro / Pedra Branca"
                 value={visitData.bairro}
                 onChange={(e) => setVisitData({ ...visitData, bairro: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
               />
             </div>
 
             <div>
               <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                <Clock className="w-3.5 h-3.5 text-gold-dark" /> Melhor Turno
+                <Clock className="w-3.5 h-3.5 text-brand-blue" /> Melhor Turno
               </label>
               <select
                 value={visitData.turno}
                 onChange={(e) => setVisitData({ ...visitData, turno: e.target.value })}
-                className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 focus:outline-none transition-colors"
+                className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 focus:outline-none transition-all"
               >
                 <option value="Manhã (08h às 12h)">Manhã (08h às 12h)</option>
                 <option value="Tarde (13h30 às 18h)">Tarde (13h30 às 18h)</option>
@@ -362,22 +362,22 @@ _Enviado pelo formulário do site metodo-limpezas.com.br_`
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-              <MessageSquare className="w-3.5 h-3.5 text-gold-dark" /> O que você gostaria de priorizar na avaliação?
+              <MessageSquare className="w-3.5 h-3.5 text-brand-blue" /> O que você gostaria de priorizar na avaliação?
             </label>
             <textarea
               rows={3}
               placeholder="Ex.: Gostaria de alinhar dias e horários fixos para consultórios e recepção com profissional dedicado..."
               value={visitData.detalhes}
               onChange={(e) => setVisitData({ ...visitData, detalhes: e.target.value })}
-              className="w-full bg-slate-50 border border-slate-300 focus:border-gold focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-colors"
+              className="w-full bg-slate-50/80 border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 focus:bg-white rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none transition-all"
             />
           </div>
 
           <Button
             type="submit"
-            className="w-full py-4 bg-gold hover:bg-gold-hover text-navy-950 text-base font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"
+            className="w-full py-4 bg-gradient-to-r from-[#004A6F] to-[#0284C7] hover:from-[#003854] hover:to-[#0369A1] text-white text-base font-bold rounded-xl shadow-lg shadow-sky-900/20 active:scale-[0.99] transition-all flex items-center justify-center gap-2"
           >
-            <Calendar className="w-5 h-5" />
+            <Calendar className="w-5 h-5 text-brand-sky" />
             Confirmar e Agendar Visita Técnica no WhatsApp
           </Button>
           <p className="text-center text-xs text-slate-500">

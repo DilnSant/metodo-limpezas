@@ -54,9 +54,23 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-[#F8FAFC] text-slate-900;
     font-family: "Poppins", sans-serif;
   }
+}
+
+/* Micro-detalhes editoriais e gradientes sutis */
+.bg-mesh-pattern {
+  background-image: 
+    radial-gradient(at 10% 10%, rgba(2, 132, 199, 0.04) 0px, transparent 50%),
+    radial-gradient(at 90% 20%, rgba(15, 23, 42, 0.03) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, rgba(14, 165, 233, 0.03) 0px, transparent 60%);
+}
+
+.text-gradient-navy {
+  background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 60%, #0369A1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 html {
