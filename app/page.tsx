@@ -60,28 +60,28 @@ export default function MetodoLimpezasPage() {
       {/* Botão flutuante WhatsApp */}
       <FloatingWhatsApp />
 
-      {/* Top Banner Corporativo com Cidades - Topbar Fina com Detalhe Dourado */}
-      <div className="bg-[#060D1E] text-slate-300 py-1.5 px-4 text-xs font-medium border-b border-amber-500/20">
-        <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
-          <div className="flex items-center gap-2">
+      {/* Top Banner Corporativo com Cidades - Topbar Fina com Detalhe Dourado em Negrito */}
+      <div className="bg-[#060D1E] text-slate-100 py-1.5 px-4 text-xs font-bold border-b border-amber-500/20">
+        <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left font-bold">
+          <div className="flex items-center gap-2 font-bold">
             <span className="inline-flex items-center gap-1.5 font-bold text-amber-400">
               <MapPin className="w-3.5 h-3.5 text-amber-400" />
               Grande Florianópolis:
             </span>
-            <span className="text-slate-200">São José • Florianópolis • Palhoça • Biguaçu</span>
+            <span className="text-white font-bold">São José • Florianópolis • Palhoça • Biguaçu</span>
           </div>
-          <div className="hidden md:flex items-center gap-4 text-slate-400 text-[11px]">
-            <span>Contrato PJ com NF-e e Boleto</span>
-            <span>•</span>
-            <span className="text-amber-400 font-semibold tracking-wide">Mais que limpeza, um método!</span>
+          <div className="hidden md:flex items-center gap-4 text-slate-100 text-xs font-bold">
+            <span className="font-bold text-white">Contrato PJ com NF-e e Boleto</span>
+            <span className="text-amber-400 font-bold">•</span>
+            <span className="text-amber-400 font-bold tracking-wide">Mais que limpeza, um método!</span>
           </div>
         </div>
       </div>
 
       {/* Header Fixo Escuro Corporativo (Opção B) */}
       <header className="sticky top-0 z-40 bg-[#0B132B]/95 backdrop-blur-md border-b border-slate-800 shadow-[0_4px_20px_rgba(0,0,0,0.35)]">
-        <div className="w-full max-w-[1536px] mx-auto px-4 sm:px-6 h-20 md:h-22 flex items-center justify-between gap-2 lg:gap-4">
-          {/* Logo com Slogan e Efeito de Zoom 30% no Hover */}
+        <div className="w-full max-w-[1536px] mx-auto px-4 sm:px-6 h-22 md:h-24 flex items-center justify-between gap-2 lg:gap-4">
+          {/* Logo com Slogan aumentado em 30% e Efeito de Zoom 30% no Hover */}
           <Link
             href="/"
             className="relative z-30 flex items-center flex-shrink-0 mr-4 lg:mr-8 group focus:outline-none"
@@ -91,10 +91,10 @@ export default function MetodoLimpezasPage() {
               <Image
                 src="/images/logo site.webp"
                 alt="Método Limpezas - Mais que limpeza, um método!"
-                width={240}
-                height={75}
+                width={312}
+                height={91}
                 priority
-                className="h-11 sm:h-12 md:h-14 w-auto object-contain origin-left transition-transform duration-300 ease-in-out group-hover:scale-[1.3] drop-shadow-md"
+                className="h-14 sm:h-16 md:h-[72px] w-auto object-contain origin-left transition-transform duration-300 ease-in-out group-hover:scale-[1.3] drop-shadow-md"
               />
             </div>
           </Link>
