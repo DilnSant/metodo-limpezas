@@ -79,22 +79,22 @@ export default function MetodoLimpezasPage() {
       </div>
 
       {/* Header Fixo Escuro Corporativo (Opção B) */}
-      <header className="sticky top-0 z-40 bg-[#0B132B]/95 backdrop-blur-md border-b border-slate-800 shadow-[0_4px_20px_rgba(0,0,0,0.35)]">
-        <div className="w-full max-w-[1536px] mx-auto px-4 sm:px-6 h-22 md:h-24 flex items-center justify-between gap-2 lg:gap-4">
+      <header className="sticky top-0 z-40 bg-gradient-to-b from-[#000918] to-[#02122D] border-b border-slate-800/60 shadow-[0_4px_20px_rgba(0,0,0,0.45)]">
+        <div className="w-full max-w-[1536px] mx-auto pl-0 pr-4 sm:pr-6 h-20 md:h-[88px] flex items-center justify-between gap-2 lg:gap-4">
           {/* Logo com Slogan aumentado em 30% e Efeito de Zoom 30% no Hover */}
           <Link
             href="/"
-            className="relative z-30 flex items-center flex-shrink-0 mr-4 lg:mr-8 group focus:outline-none"
+            className="relative z-30 flex items-center flex-shrink-0 h-full m-0 p-0 mr-2 lg:mr-6 group focus:outline-none self-stretch"
             aria-label="Método Limpezas - Página Inicial"
           >
-            <div className="overflow-visible flex items-center">
+            <div className="overflow-visible flex items-center h-full p-0 m-0">
               <Image
                 src="/images/logo site.webp"
                 alt="Método Limpezas - Mais que limpeza, um método!"
                 width={312}
                 height={91}
                 priority
-                className="h-14 sm:h-16 md:h-[72px] w-auto object-contain origin-left transition-transform duration-300 ease-in-out group-hover:scale-[1.3] drop-shadow-md"
+                className="h-full w-auto object-contain object-left origin-left transition-transform duration-300 ease-in-out group-hover:scale-[1.3] drop-shadow-none mix-blend-lighten"
               />
             </div>
           </Link>
@@ -159,7 +159,7 @@ export default function MetodoLimpezasPage() {
 
         {/* Menu Mobile */}
         {mobileMenuOpen && (
-          <div className="xl:hidden bg-[#0B132B] border-b border-slate-800 px-6 py-6 space-y-4 shadow-2xl">
+          <div className="xl:hidden bg-[#010A1B] border-b border-slate-800/60 px-6 py-6 space-y-4 shadow-2xl">
             <Link
               href="#metodo"
               onClick={() => setMobileMenuOpen(false)}
