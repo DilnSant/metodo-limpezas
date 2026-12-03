@@ -3,11 +3,10 @@
 import { MessageCircle } from "lucide-react"
 
 export default function FloatingWhatsApp() {
-  const whatsappUrl =
-    "https://wa.me/5548988482877?text=Olá!+Gostaria+de+solicitar+um+orçamento+para+o+meu+espaço."
+  const whatsappUrl = "https://wa.me/5548988482877"
 
   return (
-    <aside aria-label="Atendimento via WhatsApp" className="fixed bottom-6 right-6 z-50 flex items-center group">
+    <aside aria-label="Atendimento via WhatsApp" className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 flex items-center group">
       <span className="hidden md:inline-block mr-3 px-3.5 py-1.5 bg-navy-900/95 text-white text-xs font-semibold rounded-full border border-gold/40 shadow-xl opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0">
         Fale conosco no WhatsApp
       </span>

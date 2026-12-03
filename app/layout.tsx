@@ -53,8 +53,11 @@ export const metadata: Metadata = {
     ],
   },
   icons: {
-    icon: "/favicon.png",
-    shortcut: "/favicon.png",
+    icon: [
+      { url: "/favicon.webp", type: "image/webp" },
+      { url: "/favicon.png", type: "image/png" },
+    ],
+    shortcut: "/favicon.webp",
     apple: "/apple-icon.png",
   },
 }

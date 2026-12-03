@@ -99,49 +99,27 @@ export default function MetodoLimpezasPage() {
             </div>
           </Link>
 
-          {/* Navegação Desktop em 1 única linha com links brancos e hover dourado */}
-          <nav className="hidden xl:flex items-center gap-4 2xl:gap-6 text-xs 2xl:text-sm font-medium text-slate-100 whitespace-nowrap flex-shrink-0">
-            <Link href="#metodo" className="hover:text-amber-400 transition-colors whitespace-nowrap">
+          {/* Navegação Desktop limpa com 4 links principais e bom respiro */}
+          <nav className="hidden lg:flex items-center gap-6 xl:gap-8 2xl:gap-10 text-sm font-medium text-slate-100 whitespace-nowrap flex-shrink-0">
+            <Link href="#metodo" className="hover:text-amber-400 transition-colors py-1 whitespace-nowrap">
               O Método
             </Link>
-            <Link href="#servicos" className="hover:text-amber-400 transition-colors whitespace-nowrap">
+            <Link href="#servicos" className="hover:text-amber-400 transition-colors py-1 whitespace-nowrap">
               Serviços
             </Link>
-            <Link href="#planos" className="hover:text-amber-400 transition-colors whitespace-nowrap">
-              Planos & Garantias
-            </Link>
-            <Link href="#ambientes" className="hover:text-amber-400 transition-colors whitespace-nowrap">
+            <Link href="#ambientes" className="hover:text-amber-400 transition-colors py-1 whitespace-nowrap">
               Ambientes
             </Link>
-            <Link href="#predios" className="hover:text-amber-400 transition-colors whitespace-nowrap">
-              Prédios Atendidos
-            </Link>
-            <Link href="#depoimentos" className="hover:text-amber-400 transition-colors whitespace-nowrap">
+            <Link href="#depoimentos" className="hover:text-amber-400 transition-colors py-1 whitespace-nowrap">
               Depoimentos
-            </Link>
-            <Link href="#diferenciais" className="hover:text-amber-400 transition-colors whitespace-nowrap">
-              Diferenciais PJ
-            </Link>
-            <Link href="#contato" className="hover:text-amber-400 transition-colors whitespace-nowrap">
-              Orçamento
             </Link>
           </nav>
 
-          {/* Ações Header Desktop */}
-          <div className="hidden md:flex items-center gap-2.5 2xl:gap-3 flex-shrink-0 whitespace-nowrap">
-            <a
-              href={defaultWhatsAppLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-100 hover:text-white px-3.5 py-2.5 rounded-lg bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 transition-all whitespace-nowrap shadow-sm"
-            >
-              <MessageCircle className="w-4 h-4 text-emerald-400" />
-              (48) 98848-2877
-            </a>
-
+          {/* Ação Única Header Desktop */}
+          <div className="hidden md:flex items-center flex-shrink-0 whitespace-nowrap pl-2">
             <Link href="#contato" className="whitespace-nowrap">
-              <Button className="bg-[#E5A93B] hover:bg-[#D4AF37] text-[#071224] font-black text-xs uppercase tracking-wider px-4 py-2.5 rounded-lg shadow-[0_2px_14px_rgba(229,169,59,0.35)] transition-all hover:scale-105 active:scale-95 whitespace-nowrap border border-amber-300/40">
-                Visita Técnica Gratuita
+              <Button className="bg-[#E5A93B] hover:bg-[#D4AF37] text-[#071224] font-black text-xs sm:text-sm uppercase tracking-wider px-5 py-2.5 rounded-lg shadow-[0_2px_14px_rgba(229,169,59,0.35)] transition-all hover:scale-105 active:scale-95 whitespace-nowrap border border-amber-300/40">
+                Solicitar Orçamento
               </Button>
             </Link>
           </div>
@@ -150,7 +128,7 @@ export default function MetodoLimpezasPage() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="xl:hidden p-2 text-slate-200 hover:text-amber-400 focus:outline-none flex-shrink-0"
+            className="lg:hidden p-2 text-slate-200 hover:text-amber-400 focus:outline-none flex-shrink-0"
             aria-label="Abrir Menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6 text-amber-400" /> : <Menu className="w-6 h-6" />}
@@ -159,73 +137,43 @@ export default function MetodoLimpezasPage() {
 
         {/* Menu Mobile */}
         {mobileMenuOpen && (
-          <div className="xl:hidden bg-[#010A1B] border-b border-slate-800/60 px-6 py-6 space-y-4 shadow-2xl">
+          <div className="lg:hidden bg-[#010A1B] border-b border-slate-800/60 px-6 py-6 space-y-4 shadow-2xl">
             <Link
               href="#metodo"
               onClick={() => setMobileMenuOpen(false)}
-              className="block text-base font-semibold text-slate-100 hover:text-amber-400"
+              className="block py-1.5 text-base font-semibold text-slate-100 hover:text-amber-400"
             >
               O Método
             </Link>
             <Link
               href="#servicos"
               onClick={() => setMobileMenuOpen(false)}
-              className="block text-base font-semibold text-slate-100 hover:text-amber-400"
+              className="block py-1.5 text-base font-semibold text-slate-100 hover:text-amber-400"
             >
-              Serviços Especializados
-            </Link>
-            <Link
-              href="#planos"
-              onClick={() => setMobileMenuOpen(false)}
-              className="block text-base font-semibold text-slate-100 hover:text-amber-400"
-            >
-              Planos & Garantias
+              Serviços
             </Link>
             <Link
               href="#ambientes"
               onClick={() => setMobileMenuOpen(false)}
-              className="block text-base font-semibold text-slate-100 hover:text-amber-400"
+              className="block py-1.5 text-base font-semibold text-slate-100 hover:text-amber-400"
             >
-              Ambientes Atendidos
-            </Link>
-            <Link
-              href="#predios"
-              onClick={() => setMobileMenuOpen(false)}
-              className="block text-base font-semibold text-slate-100 hover:text-amber-400"
-            >
-              Prédios Atendidos
+              Ambientes
             </Link>
             <Link
               href="#depoimentos"
               onClick={() => setMobileMenuOpen(false)}
-              className="block text-base font-semibold text-slate-100 hover:text-amber-400"
+              className="block py-1.5 text-base font-semibold text-slate-100 hover:text-amber-400"
             >
-              Depoimentos de Clientes
+              Depoimentos
             </Link>
-            <Link
-              href="#diferenciais"
-              onClick={() => setMobileMenuOpen(false)}
-              className="block text-base font-semibold text-slate-100 hover:text-amber-400"
-            >
-              Diferenciais PJ
-            </Link>
-            <div className="pt-4 border-t border-slate-800 flex flex-col gap-3">
+            <div className="pt-4 border-t border-slate-800">
               <Link
                 href="#contato"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full py-3.5 text-center bg-[#E5A93B] hover:bg-[#D4AF37] text-[#071224] font-black rounded-lg shadow-md"
+                className="block w-full py-3.5 text-center bg-[#E5A93B] hover:bg-[#D4AF37] text-[#071224] font-black uppercase tracking-wider text-sm rounded-lg shadow-md"
               >
-                Solicitar Visita Técnica Gratuita
+                Solicitar Orçamento
               </Link>
-              <a
-                href={defaultWhatsAppLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-3.5 text-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-lg flex items-center justify-center gap-2"
-              >
-                <MessageCircle className="w-5 h-5" />
-                Falar no WhatsApp
-              </a>
             </div>
           </div>
         )}
@@ -276,7 +224,7 @@ export default function MetodoLimpezasPage() {
               </div>
 
               {/* Botões de Conversão */}
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-3">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
                 <Link href="#contato" className="flex-1 sm:flex-none">
                   <Button
                     size="lg"
@@ -288,7 +236,7 @@ export default function MetodoLimpezasPage() {
                 </Link>
 
                 <a
-                  href={defaultWhatsAppLink}
+                  href="https://wa.me/5548988482877"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 sm:flex-none"
@@ -1553,11 +1501,11 @@ export default function MetodoLimpezasPage() {
       </section>
 
       {/* FOOTER CORPORATIVO DE ALTA AUTORIDADE COM A LOGO "metodo-gold-logo.png" AO LADO ESQUERDO DO TEXTO */}
-      <footer className="bg-[#071224] border-t border-slate-800 py-14 text-slate-400 text-xs">
+      <footer className="bg-[#071224] border-t border-slate-800 pt-14 pb-24 sm:pb-16 text-slate-400 text-xs">
         <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-5 md:grid-cols-2 gap-8 mb-12 items-center">
+          <div className="grid lg:grid-cols-12 md:grid-cols-2 gap-8 mb-12 items-start">
             {/* Coluna 1: Logo ao lado ESQUERDO do texto de parágrafo e aumentada em 40% */}
-            <div className="lg:col-span-2 md:col-span-2">
+            <div className="lg:col-span-4 md:col-span-2">
               <div className="flex items-center gap-5">
                 <div className="flex-shrink-0 flex items-center justify-center">
                   <Image
@@ -1574,8 +1522,35 @@ export default function MetodoLimpezasPage() {
               </div>
             </div>
 
-            {/* Coluna 2: Cidades */}
-            <div className="space-y-3">
+            {/* Coluna 2: Navegação Institucional (links secundários movidos do topo) */}
+            <div className="lg:col-span-2 space-y-3">
+              <h5 className="text-xs uppercase font-bold text-white tracking-wider">Navegação</h5>
+              <ul className="space-y-2 text-slate-300 text-xs">
+                <li>
+                  <Link href="#planos" className="hover:text-amber-400 transition-colors">
+                    Planos & Garantias
+                  </Link>
+                </li>
+                <li>
+                  <Link href="#predios" className="hover:text-amber-400 transition-colors">
+                    Prédios Atendidos
+                  </Link>
+                </li>
+                <li>
+                  <Link href="#diferenciais" className="hover:text-amber-400 transition-colors">
+                    Diferenciais PJ
+                  </Link>
+                </li>
+                <li>
+                  <Link href="#contato" className="hover:text-amber-400 transition-colors">
+                    Orçamento
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Coluna 3: Cidades */}
+            <div className="lg:col-span-2 space-y-3">
               <h5 className="text-xs uppercase font-bold text-white tracking-wider">Cidades Atendidas</h5>
               <ul className="space-y-1.5 text-slate-300 text-xs">
                 <li>• São José - SC</li>
@@ -1585,23 +1560,32 @@ export default function MetodoLimpezasPage() {
               </ul>
             </div>
 
-            {/* Coluna 3: Padrão Corporativo */}
-            <div className="space-y-3">
+            {/* Coluna 4: Padrão Corporativo */}
+            <div className="lg:col-span-2 space-y-3">
               <h5 className="text-xs uppercase font-bold text-white tracking-wider">Padrão Corporativo</h5>
               <ul className="space-y-1.5 text-slate-300 text-xs">
-                <li>• Atendimento Personalizado & Exclusivo</li>
                 <li>• Pessoa Fixa (Sem Rotatividade)</li>
-                <li>• Garantia de Assiduidade no Horário</li>
+                <li>• Garantia de Assiduidade</li>
                 <li>• Insumos & Equipamentos Inclusos</li>
-                <li>• Contratos PJ com Nota Fiscal e Boleto</li>
+                <li>• Contratos PJ com NF-e e Boleto</li>
               </ul>
             </div>
 
-            {/* Coluna 4: Contato & Legal */}
-            <div className="space-y-3">
+            {/* Coluna 5: Contato & Legal */}
+            <div className="lg:col-span-2 space-y-3">
               <h5 className="text-xs uppercase font-bold text-white tracking-wider">Contato & Termos</h5>
               <div className="space-y-2 text-xs">
-                <p>WhatsApp: <a href={defaultWhatsAppLink} target="_blank" rel="noopener noreferrer" className="text-amber-300 font-bold hover:underline">+55 48 98848-2877</a></p>
+                <p>
+                  WhatsApp:{" "}
+                  <a
+                    href="https://wa.me/5548988482877"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-amber-300 font-bold hover:underline whitespace-nowrap"
+                  >
+                    (48) 98848-2877
+                  </a>
+                </p>
                 <p>Santa Catarina - Brasil</p>
                 <div className="pt-2 flex flex-col gap-1">
                   <Link href="/privacidade" className="text-slate-400 hover:text-white transition-colors underline">
